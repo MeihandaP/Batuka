@@ -1,0 +1,5 @@
+ansys-dpf-core
+pyvista
+meshio
+numpy
+pillow

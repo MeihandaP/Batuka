@@ -1,0 +1,25 @@
+THIRD-PARTY NOTICES
+
+Batuka bundles or depends on the following third-party software.
+Each component remains under its own license.
+
+Bundled at runtime (included in Batuka.exe):
+- ansys-dpf-core ........ MIT License            https://github.com/ansys/pydpf-core
+- PyVista ............... MIT License            https://github.com/pyvista/pyvista
+- VTK (PyVista dependency) BSD License           https://vtk.org
+- meshio ................ MIT License            https://github.com/nschloe/meshio
+- NumPy ................. BSD-3-Clause and other permissive licenses  https://numpy.org
+- Pillow ................ MIT-CMU (HPND) License  https://python-pillow.org
+- Python and Tkinter .... Python Software Foundation License and Tcl/Tk license
+
+Build tools (not bundled as source):
+- PyInstaller ........... GPLv2-or-later with a special exception that permits
+                          distributing programs built with PyInstaller.
+- Inno Setup ............ Free installer compiler; see https://jrsoftware.org
+
+Required at runtime but NOT distributed with Batuka:
+- ANSYS or DPF Server ... Proprietary, licensed by ANSYS, Inc. Users must have a
+                          valid ANSYS license or DPF Server installation.
+
+Full license texts are available from each project's repository.
+Batuka is not affiliated with, endorsed by, or sponsored by ANSYS, Inc.
